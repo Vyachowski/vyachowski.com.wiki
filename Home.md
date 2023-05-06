@@ -1,14 +1,12 @@
-# Branch Naming Convention
+# Vyachowski.com
+Personal website for a fornt-end / back-end developer
 
-- **feature** is for adding, refactoring or removing a feature
-- **bugfix** is for fixing a bug
-- **hotfix** is for changing code with a temporary solution and/or without following the usual process (usually because of an emergency)
-- **test** is for experimenting outside of an issue/ticket
-- kebab case
-- no ref by default
-- e.g. ```git branch test/refactor-components-with-atomic-design```
+## Branch Naming Convention
 
-# Commit Naming Convention
+- **main** for the current version of site
+- **develop** is for developing new features, test and refactor them
+
+## Commit Naming Convention
 
 A commit message should start with a category of change. You can pretty much use the following 4 categories for everything: feat, fix, refactor, and chore.
 
